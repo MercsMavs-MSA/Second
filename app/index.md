@@ -19,6 +19,8 @@ This release is experimental, and may not work correctly. Use at your own risk.
 
 {{< cards >}}
 
+  {{< card link="./0.2.0+13-alpha6/" title="Release 0.2.0+13-alpha6" icon="tag" subtitle="Official release 0.2.0+13-alpha6" >}}
+
   {{< card link="./0.2.0+12-alpha5/" title="Release 0.2.0+12-alpha5" icon="tag" subtitle="Official release 0.2.0+12-alpha5" >}}
 
 {{< /cards >}}
